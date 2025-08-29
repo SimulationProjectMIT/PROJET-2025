@@ -1,0 +1,65 @@
+\chapter{Auto-\/\+Pilot}
+\hypertarget{index}{}\label{index}\index{Auto-\/Pilot@{Auto-\/Pilot}}
+\begin{DoxyAuthor}{Author}
+JAOJOMA Anjaraniaina Sedric 
+
+RAKOTONDRASOA Joharimisa 
+
+ROBSON Ambinina Minosoa
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+28-\/08-\/2025
+\end{DoxyDate}
+\DoxyHorRuler{0}
+ \hypertarget{index_description}{}\doxysection{\texorpdfstring{Description Générale}{Description Générale}}\label{index_description}
+Le projet {\bfseries{Auto-\/\+Pilot}} est une {\bfseries{SIMULATION}} qui reproduit de manière réaliste les étapes d\textquotesingle{}un lancement de fusée, depuis la préparation jusqu\textquotesingle{}au suivi de trajectoire entre deux points A et B.
+
+\DoxyHorRuler{0}
+ \hypertarget{index_fonctionnalites}{}\doxysection{\texorpdfstring{Fonctionnalités principales}{Fonctionnalités principales}}\label{index_fonctionnalites}
+
+\begin{DoxyItemize}
+\item {\bfseries{Checking pré-\/vol}} \+: vérification des données de base (carburant, météo, consommation estimée,...).
+\item {\bfseries{Lancement/\+Décollage}} \+: affichage en temps réel des paramètres (vitesses, accélération, poussée moteur, températures, pressions,..).
+\item {\bfseries{Suivi Trajectoire}} \+: suivi de l’état général de la fusée avec anomalies simulées et corrections possibles \+:
+\begin{DoxyItemize}
+\item Suivi \+: altitude, inclinaison, position (Longitude-\/\+Latitude-\/\+Altitude).
+\item Anomalies \+: déviation, surchauffe, alertes simulées,...
+\item Correction AUTO \+: auto-\/refroidissement des moteurs,..
+\item Correction MANUELLE \+: intervention de l’utilisateur.
+\end{DoxyItemize}
+\item {\bfseries{Journalisation}} \+: enregistrement chronologique seconde par seconde.
+\item {\bfseries{Historique}} \+: sauvegarde et relecture des lancements simulés.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+ \hypertarget{index_calculs}{}\doxysection{\texorpdfstring{Calculs scientifiques}{Calculs scientifiques}}\label{index_calculs}
+
+\begin{DoxyItemize}
+\item Checking \+: masse totale, autonomie carburant,...
+\item Suivi \+: cinématique 3D (Longitude, Latitude, Altitude).
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+ \hypertarget{index_objectifs}{}\doxysection{\texorpdfstring{Objectifs}{Objectifs}}\label{index_objectifs}
+
+\begin{DoxyItemize}
+\item Fournir une simulation réaliste mais {\bfseries{contrôlable}} par l’utilisateur.
+\item Optimiser l’affichage console pour présenter un maximum de données utiles.
+\item Démontrer l’intégration de la simulation en {\bfseries{C}} et la programmation système sous {\bfseries{Linux}}.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+ \begin{DoxyParagraph}{Entrées}
+
+\begin{DoxyItemize}
+\item Fichier mission contenant les paramètres initiaux (carburant, météo, etc.).
+\item Choix utilisateur (corrections manuelles).
+\end{DoxyItemize}
+\end{DoxyParagraph}
+\begin{DoxyParagraph}{Sorties}
+
+\begin{DoxyItemize}
+\item Journal complet en console.
+\item Historique des lancements sauvegardés. 
+\end{DoxyItemize}
+\end{DoxyParagraph}
